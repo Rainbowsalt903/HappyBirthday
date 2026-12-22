@@ -1,7 +1,7 @@
  // Reasons database
  const reasons = [
         { 
-        text: "You're my favourite notification, every single time. 💖",
+        text: "Out of everyone, I'd pick you every single time. 💖",
         emoji: "🌟",
         gif: "gif1.gif"
     },
